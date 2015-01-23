@@ -45,6 +45,8 @@ Variáveis em cada template:
 - `company_name`
 - `coordenador`
 - `coordenador_telefone`
+- `address` (endereço promotor)
+- `address_number` (endereço promotor)
 
 # tabela_pis_infoco
 - `logo`
@@ -73,6 +75,8 @@ Variáveis em cada template:
 - `start_date`
 - `end_date`
 - `phone`
+- `function` (referente ao cargo)
+
 # walmart
 - `logo`
 - `city`
@@ -82,6 +86,9 @@ Variáveis em cada template:
 - `store`
 - `product`
 - `product_activity`
+- `civil_state` (relativo ao promoter)
+- `nationality` (relativo ao promoter)
+- `store_email`
 
 # carta_andorinha
 - `logo`
@@ -95,6 +102,10 @@ Variáveis em cada template:
 - `end_hour`
 - `phone`
 - `coordenador`
+- `address` (promotor)
+- `address_number` (promotor)
+- `neighborhood` (promotor)
+- `registro_emprego` (promotor)
 
 # carta_razao_social_rede_walmart
 - `logo`
@@ -120,6 +131,9 @@ Variáveis em cada template:
 - `store`
 - `product`
 - `product_activity`
+- `civil_state` (relativo ao promoter)
+- `nationality` (relativo ao promoter)
+- `store_email`
 
 # zaffari
 - `logo`
